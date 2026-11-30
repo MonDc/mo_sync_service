@@ -12,6 +12,11 @@ RUN CGO_ENABLED=0 GOOS=linux go build -o mo_sync_service ./cmd/api
 # Run stage
 FROM alpine:latest
 
+LABEL org.opencontainers.image.vendor="ddr-docker004" \
+      org.opencontainers.image.author="docker004-server" \
+      org.opencontainers.image.source="https://github.com/MonDc/mo_sync_service" \
+      org.opencontainers.image.description="mo_sync_service — built on DDR (docker004)"
+
 RUN apk --no-cache add ca-certificates
 
 WORKDIR /root/
