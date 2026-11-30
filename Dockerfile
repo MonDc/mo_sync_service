@@ -23,7 +23,6 @@ WORKDIR /root/
 
 COPY --from=builder /app/mo_sync_service .
 COPY --from=builder /app/config/config.yaml ./config/
-COPY --from=builder /app/scripts/migrations ./scripts/migrations
 
 EXPOSE 8081 9090
 
